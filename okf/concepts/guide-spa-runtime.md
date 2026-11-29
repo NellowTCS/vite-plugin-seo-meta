@@ -4,10 +4,10 @@ title: "SPA Runtime"
 description: "Update SEO tags when the URL changes in a single-page app."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/spa-runtime/"
 path: /guide/spa-runtime/
-updated: 2026-11-20
+updated: 2026-11-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-11-20T10:00:51.798Z"
+  generated_at: "2026-11-29T06:38:27.854Z"
 ---
 ---
 title: "SPA Runtime"

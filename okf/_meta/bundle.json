@@ -1,12 +1,12 @@
 {
-  "okf_version": "0.10.0",
+  "okf_version": "0.10.1",
   "bundle": {
     "name": "vite-plugin-seo-meta",
     "title": "vite-plugin-seo-meta",
     "description": "",
     "url": "https://nellowtcs.me/vite-plugin-seo-meta/",
     "generated_by": "@docmd/plugin-okf",
-    "generated_at": "2026-11-20T10:00:51.799Z",
+    "generated_at": "2026-11-29T06:38:27.857Z",
     "default_type": "concept"
   },
   "stats": {
