@@ -7,7 +7,7 @@ path: /reference/config/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T09:16:40.963Z"
+  generated_at: "2026-12-06T09:18:14.125Z"
 ---
 ---
 title: "Config Reference"

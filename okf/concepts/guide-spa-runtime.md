@@ -7,7 +7,7 @@ path: /guide/spa-runtime/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T09:16:40.960Z"
+  generated_at: "2026-12-06T09:18:14.123Z"
 ---
 ---
 title: "SPA Runtime"
