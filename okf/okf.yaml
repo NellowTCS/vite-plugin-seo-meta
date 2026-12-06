@@ -1,11 +1,11 @@
-okf_version: 0.10.1
+okf_version: 0.10.2
 bundle:
   name: vite-plugin-seo-meta
   title: vite-plugin-seo-meta
   description: ""
   url: "https://nellowtcs.me/vite-plugin-seo-meta/"
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:01:20.372Z"
+  generated_at: "2026-12-06T08:12:04.897Z"
   default_type: concept
 stats:
   concepts: 16

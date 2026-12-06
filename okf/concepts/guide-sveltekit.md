@@ -4,10 +4,10 @@ title: SvelteKit
 description: "Inject SEO head tags in SvelteKit with a server handle hook."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/sveltekit/"
 path: /guide/sveltekit/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:01:20.370Z"
+  generated_at: "2026-12-06T08:12:04.893Z"
 ---
 ---
 title: "SvelteKit"

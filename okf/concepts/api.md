@@ -4,10 +4,10 @@ title: API
 description: "Public exports: seo(), defineSeoConfig(), the runtime helper, and the SvelteKit handle."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/api/"
 path: /api/
-updated: 2026-12-03
+updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-03T21:01:20.365Z"
+  generated_at: "2026-12-06T08:12:04.887Z"
 ---
 ---
 title: "API"
