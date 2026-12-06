@@ -7,7 +7,7 @@ path: /guide/validation/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T09:18:14.124Z"
+  generated_at: "2026-12-06T20:51:45.902Z"
 ---
 ---
 title: "Validation"
