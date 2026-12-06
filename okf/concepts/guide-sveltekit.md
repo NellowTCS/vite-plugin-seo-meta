@@ -7,7 +7,7 @@ path: /guide/sveltekit/
 updated: 2026-12-06
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T08:19:55.078Z"
+  generated_at: "2026-12-06T09:16:40.960Z"
 ---
 ---
 title: "SvelteKit"
