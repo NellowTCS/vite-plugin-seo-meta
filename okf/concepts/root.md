@@ -4,10 +4,10 @@ title: vite-plugin-seo-meta
 description: "All-in-one Vite plugin that generates meta tags, canonical, Open Graph, Twitter Cards, JSON-LD, hreflang, robots.txt and sitemap.xml for your app."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/"
 path: /
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T20:51:45.902Z"
+  generated_at: "2026-12-08T07:14:05.356Z"
 ---
 ---
 title: "vite-plugin-seo-meta"

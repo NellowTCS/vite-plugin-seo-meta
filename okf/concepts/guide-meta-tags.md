@@ -4,10 +4,10 @@ title: "Meta Tags"
 description: "How the plugin emits title, description, canonical and robots meta tags."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/meta-tags/"
 path: /guide/meta-tags/
-updated: 2026-12-06
+updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-06T20:51:45.899Z"
+  generated_at: "2026-12-08T07:14:05.353Z"
 ---
 ---
 title: "Meta Tags"
