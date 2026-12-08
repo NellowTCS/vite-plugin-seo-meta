@@ -7,7 +7,7 @@ path: /guide/hreflang/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:14:05.353Z"
+  generated_at: "2026-12-08T07:28:13.597Z"
 ---
 ---
 title: "hreflang"
