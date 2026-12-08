@@ -7,7 +7,7 @@ path: /
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T11:22:53.545Z"
+  generated_at: "2026-12-08T11:23:28.370Z"
 ---
 ---
 title: "vite-plugin-seo-meta"
