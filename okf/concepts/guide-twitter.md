@@ -7,7 +7,7 @@ path: /guide/twitter/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T08:06:43.667Z"
+  generated_at: "2026-12-08T11:22:53.545Z"
 ---
 ---
 title: "Twitter Cards"
