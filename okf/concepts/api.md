@@ -7,7 +7,7 @@ path: /api/
 updated: 2026-12-08
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-08T07:28:13.594Z"
+  generated_at: "2026-12-08T08:06:43.660Z"
 ---
 ---
 title: "API"
