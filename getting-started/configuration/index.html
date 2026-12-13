@@ -10,7 +10,7 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8">
-    <meta name="generator" content="docmd v0.10.2">
+    <meta name="generator" content="docmd v0.10.3">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <script>
@@ -27,21 +27,6 @@
       window.DOCMD_LOCALE = "";
       window.DOCMD_DEFAULT_LOCALE = "";
     </script>
-    <style>
-      html {
-        visibility: hidden;
-      }
-    </style>
-    <title>Configuration - vite-plugin-seo-meta</title>
-    
-    
-
-    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxllwon0">
-    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxllwon0">
-    
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxllwon0" id="hljs-light" >
-    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxllwon0" id="hljs-dark" disabled>
-    
     <script>/**
  * --------------------------------------------------------------------
  * docmd : the zero-config documentation engine.
@@ -85,21 +70,28 @@
       theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     }
 
-    // 2. Apply to Root
+    // 2. Apply to Root immediately (before any stylesheets load — zero FOUC)
     document.documentElement.setAttribute('data-theme', theme);
 
-    // 3. Highlight.js Toggle Strategy
-    var lightLink = document.getElementById('hljs-light');
-    var darkLink = document.getElementById('hljs-dark');
-
-    if (lightLink && darkLink) {
-      if (theme === 'dark') {
-        lightLink.disabled = true;
-        darkLink.disabled = false;
-      } else {
-        lightLink.disabled = false;
-        darkLink.disabled = true;
+    // 3. Highlight.js Toggle Strategy (works both before and after <link id="hljs-*"> is parsed)
+    function syncHljs() {
+      var lightLink = document.getElementById('hljs-light');
+      var darkLink = document.getElementById('hljs-dark');
+      if (lightLink && darkLink) {
+        if (theme === 'dark') {
+          lightLink.disabled = true;
+          darkLink.disabled = false;
+        } else {
+          lightLink.disabled = false;
+          darkLink.disabled = true;
+        }
+        return true;
       }
+      return false;
+    }
+
+    if (!syncHljs()) {
+      document.addEventListener('DOMContentLoaded', syncHljs, { once: true });
     }
 
     document.documentElement.style.visibility = "visible";
@@ -108,6 +100,16 @@
     console.error('Theme init failed', e);
   }
 })();</script>
+    <title>Configuration - vite-plugin-seo-meta</title>
+    
+    
+
+    <link id="site-favicon" rel="icon" href="../../assets/favicon.ico?v=mxllzw9g">
+    <link rel="stylesheet" href="../../assets/css/docmd-main.css?v=mxllzw9g">
+    
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-light.css?v=mxllzw9g" id="hljs-light" >
+    <link rel="stylesheet" href="../../assets/css/docmd-highlight-dark.css?v=mxllzw9g" id="hljs-dark" disabled>
+    
     
 <meta name="description" content="Every option the plugin accepts, with defaults.">
 <link rel="canonical" href="https://nellowtcs.me/vite-plugin-seo-meta/getting-started/configuration/">
@@ -126,10 +128,9 @@
 
 
 
-<link rel="stylesheet" href="../../assets/css/docmd-theme-sky.css?v=mxllwon0" >
-<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxllwon0" >
-<link rel="stylesheet" href="../../assets/css/docmd-openapi.css?v=mxllwon0" >
-<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxllwon0" >
+<link rel="stylesheet" href="../../assets/css/docmd-theme-sky.css?v=mxllzw9g">
+<link rel="stylesheet" href="../../assets/css/docmd-git.css?v=mxllzw9g">
+<link rel="stylesheet" href="../../assets/css/docmd-ai.css?v=mxllzw9g">
 
     
     
@@ -1097,7 +1098,7 @@
                             
                           </li>
                         
-                          <li class="breadcrumb-item active" aria-current=&quot;page&quot;>
+                          <li class="breadcrumb-item active" aria-current="page">
                             
                               <span>Configuration</span>
                             
@@ -1495,13 +1496,13 @@ The plugin fills in defaults for anything you leave out.</p>
             <div class="page-footer-actions">
               
               
-                <span class="git-last-updated" data-timestamp="1797151984000">
+                <span class="git-last-updated" data-timestamp="1797152131000">
                   <svg class="git-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <circle cx="12" cy="12" r="10"></circle>
                     <polyline points="12 6 12 12 16 14"></polyline>
                   </svg>
                   <span class="git-label">Last updated:</span>
-                  <span class="git-time" data-timestamp="1797151984000"></span>
+                  <span class="git-time" data-timestamp="1797152131000"></span>
                   
                   <div class="git-commit-tooltip" role="tooltip">
                     <div class="git-tooltip-title">Recent commits</div>
@@ -1514,10 +1515,10 @@ The plugin fills in defaults for anything you leave out.</p>
                             
                           </div>
                           <div class="git-commit-details">
-                            <div class="git-commit-message" title="Update dependency docmd-search to v0.1.9 (#40)">Update dependency docmd-search to v0....</div>
+                            <div class="git-commit-message" title="Update dependency @docmd/core to v0.10.3 (#42)">Update dependency @docmd/core to v0.1...</div>
                             <div class="git-commit-meta">
                               <span class="git-commit-author">renovate[bot]</span>
-                              <span class="git-commit-date" data-timestamp="1797151984000"></span>
+                              <span class="git-commit-date" data-timestamp="1797152131000"></span>
                             </div>
                           </div>
                         </li>
@@ -1570,17 +1571,15 @@ The plugin fills in defaults for anything you leave out.</p>
       </div>
       
       
-      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.2","buildTime":"2026-12-13T08:53:33.800Z","buildDate":"2026-12-13","buildYear":"2026","gitCommit":"8491fe0","gitBranch":"main"},"DOCMD_VERSION":"0.10.2","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-13","GIT_COMMIT":"8491fe0","GIT_BRANCH":"main","git":{"commit":"8491fe0","branch":"main"},"site":{"title":"vite-plugin-seo-meta","base":"/vite-plugin-seo-meta/"},"page":{"title":"Configuration","slug":"/vite-plugin-seo-meta/getting-started/configuration/","path":"getting-started/configuration/index.html"},"frontmatter":{"title":"Configuration","description":"Every option the plugin accepts, with defaults.","_git":{"lastUpdated":"2026-12-13T08:53:04.000Z","lastUpdatedTimestamp":1797151984000,"commits":[{"hash":"8491fe022b2b10dd5fc010ea83a6c64c75425b44","shortHash":"8491fe0","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-13T08:53:04.000Z","timestamp":1797151984000,"message":"Update dependency docmd-search to v0.1.9 (#40)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
+      <script>window.__DOCMD_VARIABLES__ = {"docmd":{"version":"0.10.3","buildTime":"2026-12-13T08:56:03.628Z","buildDate":"2026-12-13","buildYear":"2026","gitCommit":"b36e3ea","gitBranch":"main"},"DOCMD_VERSION":"0.10.3","BUILD_YEAR":"2026","BUILD_DATE":"2026-12-13","GIT_COMMIT":"b36e3ea","GIT_BRANCH":"main","git":{"commit":"b36e3ea","branch":"main"},"site":{"title":"vite-plugin-seo-meta","base":"/vite-plugin-seo-meta/"},"page":{"title":"Configuration","slug":"/vite-plugin-seo-meta/getting-started/configuration/","path":"getting-started/configuration/index.html"},"frontmatter":{"title":"Configuration","description":"Every option the plugin accepts, with defaults.","_git":{"lastUpdated":"2026-12-13T08:55:31.000Z","lastUpdatedTimestamp":1797152131000,"commits":[{"hash":"b36e3eaa202ee2e7e65f95d9d4a027553d164493","shortHash":"b36e3ea","author":"renovate[bot]","email":"29139614+renovate[bot]@users.noreply.github.com","date":"2026-12-13T08:55:31.000Z","timestamp":1797152131000,"message":"Update dependency @docmd/core to v0.10.3 (#42)","avatarUrl":"https://www.gravatar.com/avatar/8555d8629c2fc48c5a5a2280a4715590?d=mp&s=64"}]}}};</script>
       
-      <script src="../../assets/js/docmd-runtime.js?v=mxllwon0"></script>
-      <script src="../../assets/js/docmd-main.js?v=mxllwon0"></script>
-      
-      <script src="../../assets/js/docmd-git.js?v=mxllwon0"></script>
-      <script src="../../assets/js/docmd-image-lightbox.js?v=mxllwon0" ></script>
-<script src="../../assets/js/vendor/minisearch.js?v=mxllwon0" ></script>
-<script src="../../assets/js/docmd-search.js?v=mxllwon0" ></script>
-<script src="../../assets/js/docmd-git.js?v=mxllwon0" ></script>
-<script src="../../assets/js/docmd-ai.js?v=mxllwon0" ></script>
+      <script src="../../assets/js/docmd-runtime.js?v=mxllzw9g" defer></script>
+      <script src="../../assets/js/docmd-main.js?v=mxllzw9g" defer></script>
+      <script src="../../assets/js/docmd-image-lightbox.js?v=mxllzw9g" defer></script>
+<script src="../../assets/js/vendor/minisearch.js?v=mxllzw9g" defer></script>
+<script src="../../assets/js/docmd-search.js?v=mxllzw9g" defer></script>
+<script src="../../assets/js/docmd-git.js?v=mxllzw9g" defer></script>
+<script src="../../assets/js/docmd-ai.js?v=mxllzw9g" defer></script>
 
   <!-- Search Modal (Injected by @docmd/plugin-search) -->
   <div id="docmd-search-modal" class="docmd-search-modal" style="display: none;" data-semantic="true" data-show-confidence="true" data-show-filters="true"
