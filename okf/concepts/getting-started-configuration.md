@@ -7,7 +7,7 @@ path: /getting-started/configuration/
 updated: 2026-12-13
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-13T08:56:10.448Z"
+  generated_at: "2026-12-13T13:16:45.686Z"
 ---
 ---
 title: "Configuration"
