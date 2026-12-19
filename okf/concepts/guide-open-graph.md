@@ -4,10 +4,10 @@ title: "Open Graph"
 description: "og:* tags for Facebook, LinkedIn and every platform that reads them."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/open-graph/"
 path: /guide/open-graph/
-updated: 2026-12-18
+updated: 2026-12-19
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-18T04:16:32.446Z"
+  generated_at: "2026-12-19T14:38:39.679Z"
 ---
 ---
 title: "Open Graph"
