@@ -7,7 +7,7 @@ path: /guide/json-ld/
 updated: 2026-12-24
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T15:04:33.102Z"
+  generated_at: "2026-12-24T15:07:18.454Z"
 ---
 ---
 title: "JSON-LD"
