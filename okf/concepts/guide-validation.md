@@ -4,10 +4,10 @@ title: Validation
 description: "Catch misconfigured SEO before it ships."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/validation/"
 path: /guide/validation/
-updated: 2026-12-19
+updated: 2026-12-24
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T14:38:39.679Z"
+  generated_at: "2026-12-24T15:04:33.102Z"
 ---
 ---
 title: "Validation"

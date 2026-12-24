@@ -4,10 +4,10 @@ title: "Config Reference"
 description: "Every field the plugin accepts."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/reference/config/"
 path: /reference/config/
-updated: 2026-12-19
+updated: 2026-12-24
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-19T14:38:39.679Z"
+  generated_at: "2026-12-24T15:04:33.102Z"
 ---
 ---
 title: "Config Reference"
