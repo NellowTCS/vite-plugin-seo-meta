@@ -4,10 +4,10 @@ title: "Quick Start"
 description: "Add SEO to a Vite app in two minutes."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/getting-started/quickstart/"
 path: /getting-started/quickstart/
-updated: 2026-12-24
+updated: 2026-12-26
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-24T15:09:38.823Z"
+  generated_at: "2026-12-26T14:54:47.115Z"
 ---
 ---
 title: "Quick Start"
