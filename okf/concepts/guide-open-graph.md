@@ -7,7 +7,7 @@ path: /guide/open-graph/
 updated: 2026-12-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-29T19:07:21.520Z"
+  generated_at: "2026-12-29T19:09:37.731Z"
 ---
 ---
 title: "Open Graph"
