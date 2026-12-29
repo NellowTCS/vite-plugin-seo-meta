@@ -4,10 +4,10 @@ title: sitemap.xml
 description: "Generate sitemap.xml with image, video and news namespaces, plus URL caps."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/sitemap/"
 path: /guide/sitemap/
-updated: 2026-12-26
+updated: 2026-12-29
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-26T14:54:47.115Z"
+  generated_at: "2026-12-29T19:07:21.520Z"
 ---
 ---
 title: "sitemap.xml"
