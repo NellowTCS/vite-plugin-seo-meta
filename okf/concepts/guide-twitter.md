@@ -4,10 +4,10 @@ title: "Twitter Cards"
 description: "How the plugin emits twitter:* tags for summary, player and app cards."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/twitter/"
 path: /guide/twitter/
-updated: 2026-12-29
+updated: 2026-12-31
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-29T19:09:37.731Z"
+  generated_at: "2026-12-31T01:53:17.537Z"
 ---
 ---
 title: "Twitter Cards"

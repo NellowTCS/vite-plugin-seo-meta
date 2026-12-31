@@ -4,10 +4,10 @@ title: Installation
 description: "Install vite-plugin-seo-meta and set up its peer dependency."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/getting-started/installation/"
 path: /getting-started/installation/
-updated: 2026-12-29
+updated: 2026-12-31
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-29T19:09:37.731Z"
+  generated_at: "2026-12-31T01:53:17.537Z"
 ---
 ---
 title: "Installation"
