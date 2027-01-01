@@ -4,10 +4,10 @@ title: robots.txt
 description: "Generate robots.txt following RFC 9309 with agent groups, wildcards and crawl delays."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/robots/"
 path: /guide/robots/
-updated: 2026-12-31
+updated: 2027-01-01
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2026-12-31T01:53:17.537Z"
+  generated_at: "2027-01-01T15:07:26.167Z"
 ---
 ---
 title: "robots.txt"
