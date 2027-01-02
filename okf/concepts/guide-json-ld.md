@@ -4,10 +4,10 @@ title: JSON-LD
 description: "Structured data for search engines: Organization, WebSite, Article and Product."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/json-ld/"
 path: /guide/json-ld/
-updated: 2027-01-01
+updated: 2027-01-02
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2027-01-01T15:07:26.167Z"
+  generated_at: "2027-01-02T13:53:00.430Z"
 ---
 ---
 title: "JSON-LD"

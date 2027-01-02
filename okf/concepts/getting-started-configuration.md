@@ -4,10 +4,10 @@ title: Configuration
 description: "Every option the plugin accepts, with defaults."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/getting-started/configuration/"
 path: /getting-started/configuration/
-updated: 2027-01-01
+updated: 2027-01-02
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2027-01-01T15:07:26.166Z"
+  generated_at: "2027-01-02T13:53:00.430Z"
 ---
 ---
 title: "Configuration"

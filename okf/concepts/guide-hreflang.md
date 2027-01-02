@@ -4,10 +4,10 @@ title: hreflang
 description: "Tell search engines which language and region variant of a page to show."
 source: "https://nellowtcs.me/vite-plugin-seo-meta/guide/hreflang/"
 path: /guide/hreflang/
-updated: 2027-01-01
+updated: 2027-01-02
 okf:
   generated_by: "@docmd/plugin-okf"
-  generated_at: "2027-01-01T15:07:26.167Z"
+  generated_at: "2027-01-02T13:53:00.430Z"
 ---
 ---
 title: "hreflang"
